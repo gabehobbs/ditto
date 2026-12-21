@@ -1,0 +1,10 @@
+<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Ditto</title>
+    </channel>
+</rss><!-- sparkle-signatures:
+edSignature: +0ZhuMqwLmgQo/+Jhmyg5O/vYDutT1LPZmIniVu0MFnu5ASN4epl4Hdd3VtUmPZ/fWY702/C5biZJBb81mlOAA==
+length: 426
+-->
