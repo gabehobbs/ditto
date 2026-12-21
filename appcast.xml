@@ -5,25 +5,27 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Ditto</title>
         <sparkle:bundleIdentifier>com.gabe.dittodownloader</sparkle:bundleIdentifier>
         <item>
-            <title>0.2 beta</title>
-            <pubDate>Sun, 20 Dec 2026 23:55:18 -0600</pubDate>
-            <sparkle:version>202612202355</sparkle:version>
-            <sparkle:shortVersionString>0.2 beta</sparkle:shortVersionString>
+            <title>0.2.1 beta</title>
+            <pubDate>Mon, 21 Dec 2026 15:18:02 -0600</pubDate>
+            <sparkle:version>202612211518</sparkle:version>
+            <sparkle:shortVersionString>0.2.1 beta</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Ditto 0.2 beta
+            <description sparkle:format="markdown"><![CDATA[# Ditto 0.2.1 beta
 
-The first version you can share.
-
-- Ditto now updates itself. It checks once a day, asks before installing, and waits for downloads to finish.
-- Opened from a DMG or Downloads, Ditto offers to move itself to Applications, where it can update.
-- Conversion presets: build your own in Custom, keep the ones you use in the Conversion menu, and save them in
-  Settings › Presets.
+- Signing in, set up front: setup asks which browser you use and explains what your Mac will ask before it asks.
+  Chrome and similar browsers ask once for Keychain access, Safari needs Full Disk Access, and Firefox needs
+  nothing. Settings › Sign-In shows whether your browser is ready.
+- Ditto uses your browser's sign-in only when a video needs it, and tries again with it on its own.
+- Ditto checks for updates when it opens instead of on a timer, and a red dot on the Settings cog shows when an
+  update is waiting.
+- A new intro, with sound. Watch it again any time with Help › Replay Intro.
+- Buttons in Mac windows, like the update window, are easier to read.
 ]]></description>
-            <enclosure url="https://github.com/gabehobbs/ditto/releases/download/v0.2/Ditto-0.2.dmg" length="8343573" type="application/octet-stream" sparkle:edSignature="OYORDFp4dY+5sqQux3QfW9cmRq+jjATunYJznAUn02wjeSc4at18g0YMIRRoU80ju7dLWemlBgq+FHPfN+kEDw=="></enclosure>
+            <enclosure url="https://github.com/gabehobbs/ditto/releases/download/v0.2.1/Ditto-0.2.1.dmg" length="9830550" type="application/octet-stream" sparkle:edSignature="FkaG2XpLdCTB8iJN4u3NFVBjaKTOWLepchtH6I535JLQ7Y+Uf7gbD4fuNwaycf8eOUXPhYe8yZZaw0/goHfpDQ=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: Pf1Ro8ydKU/lMe+vZ2qFTeOTJV5v0C002ez0S7C2J9x+zUAmHB1DiSOofRycdv93AQSU7CGSgYqNFsdOL6UCBg==
-length: 1685
+edSignature: hxYmYeSid5L1Y0y24yb50h7AeVAiP6HiK5sZ/dshQKgaiL2oDNVxSBFUcLdd0o8mGbhJOGgMJiegOHtHTFM1AQ==
+length: 1990
 -->
