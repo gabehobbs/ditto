@@ -26,7 +26,7 @@ On first launch Ditto downloads the tools it uses (yt-dlp, ffmpeg and deno), whi
 
 ## Updates
 
-Ditto checks for a new version once a day and asks before it installs anything. An update waits for downloads to
-finish. You can turn the daily check off, or check right away, in **Settings › General**.
+Ditto checks for a new version each time it opens and asks before it installs anything. An update waits for
+downloads to finish. You can turn that check off, or check right away, in **Settings › General**.
 
 This repository only holds the downloads and the update feed (`appcast.xml`).
