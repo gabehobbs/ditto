@@ -5,27 +5,32 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Ditto</title>
         <sparkle:bundleIdentifier>com.gabe.dittodownloader</sparkle:bundleIdentifier>
         <item>
-            <title>0.2.1 beta</title>
-            <pubDate>Mon, 21 Dec 2026 15:18:02 -0600</pubDate>
-            <sparkle:version>202612211518</sparkle:version>
-            <sparkle:shortVersionString>0.2.1 beta</sparkle:shortVersionString>
+            <title>0.2.2 beta</title>
+            <pubDate>Mon, 21 Dec 2026 16:09:34 -0600</pubDate>
+            <sparkle:version>202612211609</sparkle:version>
+            <sparkle:shortVersionString>0.2.2 beta</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Ditto 0.2.1 beta
+            <description sparkle:format="markdown"><![CDATA[# Ditto 0.2.2 beta
 
-- Signing in, set up front: setup asks which browser you use and explains what your Mac will ask before it asks.
-  Chrome and similar browsers ask once for Keychain access, Safari needs Full Disk Access, and Firefox needs
-  nothing. Settings › Sign-In shows whether your browser is ready.
-- Ditto uses your browser's sign-in only when a video needs it, and tries again with it on its own.
-- Ditto checks for updates when it opens instead of on a timer, and a red dot on the Settings cog shows when an
-  update is waiting.
-- A new intro, with sound. Watch it again any time with Help › Replay Intro.
-- Buttons in Mac windows, like the update window, are easier to read.
+- Safer: other apps can no longer load their own code into Ditto.
+- Ditto checks that the tools it downloads (yt-dlp, ffmpeg and deno) are exactly the ones it was tested with, and
+  won't install anything else.
+- Ditto's own copies of ffmpeg and deno now stay up to date. Newer versions arrive with Ditto's updates.
+- Videos dubbed into other languages now download in their original language. To get a dub instead, open the
+  Quality menu and pick it under Audio language.
+- When a download finishes while others are still going, its card fades out and moves down to Finished, and the rest
+  move up. If it's the only one, it changes to finished where it is.
+- The Add Links box closes smoothly when you click Add or Cancel.
+- Settings › Sign-In and setup now show right away whether Ditto can use your browser's sign-in.
+
+After this update, your Mac may ask again to let Ditto use your browser's sign-in. Type your password, then
+click Always Allow. Pressing Return only allows it until Ditto quits.
 ]]></description>
-            <enclosure url="https://github.com/gabehobbs/ditto/releases/download/v0.2.1/Ditto-0.2.1.dmg" length="9830550" type="application/octet-stream" sparkle:edSignature="FkaG2XpLdCTB8iJN4u3NFVBjaKTOWLepchtH6I535JLQ7Y+Uf7gbD4fuNwaycf8eOUXPhYe8yZZaw0/goHfpDQ=="></enclosure>
+            <enclosure url="https://github.com/gabehobbs/ditto/releases/download/v0.2.2/Ditto-0.2.2.dmg" length="9937239" type="application/octet-stream" sparkle:edSignature="PLYTrY9GyrRuGBwC7QrQC0v6pqlTCxrGZ++A64nibqw+0rXk673mp0nnDig0JrsTQEeCMMsFhFJ3OyK7ofp9Cg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: hxYmYeSid5L1Y0y24yb50h7AeVAiP6HiK5sZ/dshQKgaiL2oDNVxSBFUcLdd0o8mGbhJOGgMJiegOHtHTFM1AQ==
-length: 1990
+edSignature: YHZ4aDb8DGo0jwbQ/gXXJ7DNCcSBxpNlUvD38EGlGBjuS8LEtL3tNlj40YftVM4+2wGr/fvcBpxFNGhg6lPhCA==
+length: 2321
 -->
