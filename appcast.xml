@@ -3,8 +3,27 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 --><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <title>Ditto</title>
+        <sparkle:bundleIdentifier>com.gabe.dittodownloader</sparkle:bundleIdentifier>
+        <item>
+            <title>0.2 beta</title>
+            <pubDate>Sun, 20 Dec 2026 23:55:18 -0600</pubDate>
+            <sparkle:version>202612202355</sparkle:version>
+            <sparkle:shortVersionString>0.2 beta</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# Ditto 0.2 beta
+
+The first version you can share.
+
+- Ditto now updates itself. It checks once a day, asks before installing, and waits for downloads to finish.
+- Opened from a DMG or Downloads, Ditto offers to move itself to Applications, where it can update.
+- Conversion presets: build your own in Custom, keep the ones you use in the Conversion menu, and save them in
+  Settings › Presets.
+]]></description>
+            <enclosure url="https://github.com/gabehobbs/ditto/releases/download/v0.2/Ditto-0.2.dmg" length="8343573" type="application/octet-stream" sparkle:edSignature="OYORDFp4dY+5sqQux3QfW9cmRq+jjATunYJznAUn02wjeSc4at18g0YMIRRoU80ju7dLWemlBgq+FHPfN+kEDw=="></enclosure>
+        </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: +0ZhuMqwLmgQo/+Jhmyg5O/vYDutT1LPZmIniVu0MFnu5ASN4epl4Hdd3VtUmPZ/fWY702/C5biZJBb81mlOAA==
-length: 426
+edSignature: Pf1Ro8ydKU/lMe+vZ2qFTeOTJV5v0C002ez0S7C2J9x+zUAmHB1DiSOofRycdv93AQSU7CGSgYqNFsdOL6UCBg==
+length: 1685
 -->
