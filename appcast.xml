@@ -5,32 +5,27 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Ditto</title>
         <sparkle:bundleIdentifier>com.gabe.dittodownloader</sparkle:bundleIdentifier>
         <item>
-            <title>0.2.2 beta</title>
-            <pubDate>Mon, 21 Dec 2026 16:09:34 -0600</pubDate>
-            <sparkle:version>202612211609</sparkle:version>
-            <sparkle:shortVersionString>0.2.2 beta</sparkle:shortVersionString>
+            <title>0.2.3 beta</title>
+            <pubDate>Mon, 21 Dec 2026 16:41:44 -0600</pubDate>
+            <sparkle:version>202612211641</sparkle:version>
+            <sparkle:shortVersionString>0.2.3 beta</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Ditto 0.2.2 beta
+            <description sparkle:format="markdown"><![CDATA[# Ditto 0.2.3 beta
 
-- Safer: other apps can no longer load their own code into Ditto.
-- Ditto checks that the tools it downloads (yt-dlp, ffmpeg and deno) are exactly the ones it was tested with, and
-  won't install anything else.
-- Ditto's own copies of ffmpeg and deno now stay up to date. Newer versions arrive with Ditto's updates.
-- Videos dubbed into other languages now download in their original language. To get a dub instead, open the
-  Quality menu and pick it under Audio language.
-- When a download finishes while others are still going, its card fades out and moves down to Finished, and the rest
-  move up. If it's the only one, it changes to finished where it is.
-- The Add Links box closes smoothly when you click Add or Cancel.
-- Settings › Sign-In and setup now show right away whether Ditto can use your browser's sign-in.
+- New H.264 Compressed conversions for smaller files, in High, Medium and Low Quality. They're in the Conversion menu.
+  They take longer to make than the other H.264 choices.
+- The Conversion menu now starts with these three in place of H.264 Quality 100 and Quality 80. Those two are still in
+  More Presets, and a menu you've arranged yourself stays as it is.
+- A new install window shows how to install Ditto and open it the first time.
 
 After this update, your Mac may ask again to let Ditto use your browser's sign-in. Type your password, then
 click Always Allow. Pressing Return only allows it until Ditto quits.
 ]]></description>
-            <enclosure url="https://github.com/gabehobbs/ditto/releases/download/v0.2.2/Ditto-0.2.2.dmg" length="9937239" type="application/octet-stream" sparkle:edSignature="PLYTrY9GyrRuGBwC7QrQC0v6pqlTCxrGZ++A64nibqw+0rXk673mp0nnDig0JrsTQEeCMMsFhFJ3OyK7ofp9Cg=="></enclosure>
+            <enclosure url="https://github.com/gabehobbs/ditto/releases/download/v0.2.3/Ditto-0.2.3.dmg" length="9663371" type="application/octet-stream" sparkle:edSignature="rOskC2dkZXJri+SH555UbHYUEx0yO4sSatB6YqvAOnIUsKrsqF5OJ/j2UPNLgAi/4Dcmb3d1Mt/IZi6QXIUrCA=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: YHZ4aDb8DGo0jwbQ/gXXJ7DNCcSBxpNlUvD38EGlGBjuS8LEtL3tNlj40YftVM4+2wGr/fvcBpxFNGhg6lPhCA==
-length: 2321
+edSignature: CITln9SzrrXf12O6gDW390YCGzWZx6cslO4kjGv0N1j4RMeT+IS2U2fHdt3eG3JyQotIjGHmheWzzEEX4ybQDw==
+length: 1937
 -->
